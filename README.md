@@ -1,4 +1,4 @@
-# HI-FI: AI Financial Buddy for Students 
+# HI-FI: An AI Financial Copilot for Students 
 ## Project Summary
 
 A student financial coaching app that uses ML risk prediction and Claude AI guidance to help university students understand and improve their financial health.
@@ -261,6 +261,8 @@ Baseline model:
 | Recall | 1.00 |
 | F1 Score | 0.99 |
 | ROC-AUC | 1.00 |
+
+> **A note on these numbers.** The `overspending` and `financial_stress` targets were generated synthetically from the same spending and income columns the models train on, so near-perfect scores mostly mean the models recovered the rule that produced the labels. We removed the most direct leakage features before training, but these metrics shouldn't be read as real-world performance. With real labelled student data, we'd expect much lower scores, and we'd check calibration first.
 
 ---
 
